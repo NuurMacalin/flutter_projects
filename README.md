@@ -4,7 +4,8 @@
 
   **A Modern, High-Performance Flutter E-Commerce Application powered by Riverpod State Management**
 
-  Developed with ❤️ by **[NuurMacalin](https://github.com/NuurMacalin)**
+  Developed with ❤️ by **[NuurMacalin](https://github.com/NuurMacalin)**  
+  *Software Engineer at **Raed Innovation** | Co-Founder of **Mudnaan Technology***
 
   ---
 
@@ -103,12 +104,24 @@ flutter run
 
 ---
 
-## 👨‍💻 Developer & Author
+## 👨‍💻 About The Developer
 
-Designed, built, and maintained by **NuurMacalin**.
+<div align="center">
 
-- **GitHub**: [@NuurMacalin](https://github.com/NuurMacalin)
-- **Repository**: [https://github.com/NuurMacalin/flutter_projects](https://github.com/NuurMacalin/flutter_projects)
+### **NuurMacalin**
+**Software Engineer & Tech Co-Founder**
+
+[![GitHub](https://img.shields.io/badge/GitHub-NuurMacalin-181717?style=for-the-badge&logo=github)](https://github.com/NuurMacalin)
+[![Company](https://img.shields.io/badge/Company-Raed_Innovation-0052CC?style=for-the-badge&logo=rocket)](https://github.com/NuurMacalin)
+[![Co-Founder](https://img.shields.io/badge/Co--Founder-Mudnaan_Technology-FFab00?style=for-the-badge&logo=star)](https://github.com/NuurMacalin)
+
+</div>
+
+### 🌟 Experience & Highlights
+
+- 🏢 **Software Engineer at Raed Innovation**: Contributed directly to the architectural development and implementation of enterprise-grade **ERP Systems**.
+- 🚀 **Co-Founder at Mudnaan Technology**: Driving technology innovation, modern mobile/web architecture, and scalable software solutions.
+- 📱 **Flutter & Dart Specialist**: Crafting high-performance mobile, web, and desktop applications using Riverpod, clean architecture, and reactive design patterns.
 
 ---
 
